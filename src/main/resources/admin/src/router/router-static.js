@@ -22,10 +22,6 @@
 	import shijianfenpei from '@/views/modules/shijianfenpei/list'
 	import shijianjilu from '@/views/modules/shijianjilu/list'
 	import xunluorenwu from '@/views/modules/xunluorenwu/list'
-	import renwuwancheng from '@/views/modules/renwuwancheng/list'
-	import shebeileixing from '@/views/modules/shebeileixing/list'
-	import jiankongshebei from '@/views/modules/jiankongshebei/list'
-	import shebeixunjian from '@/views/modules/shebeixunjian/list'
 	import xuncharenwu from '@/views/modules/xuncharenwu/list'
 	import xunchadaka from '@/views/modules/xunchadaka/list'
 	import tousuyujianyi from '@/views/modules/tousuyujianyi/list'
@@ -138,35 +134,10 @@ export const routes = [{
 	}
 	,{
 		path: '/xunluorenwu',
-		name: '巡逻任务',
+		name: '事件处理',
 		component: xunluorenwu
 	}
-	,{
-		path: '/renwuwancheng',
-		name: '任务完成',
-		component: renwuwancheng
-	}
-	,{
-		path: '/shebeileixing',
-		name: '设备类型',
-		component: shebeileixing
-	}
-	,{
-		path: '/jiankongshebei',
-		name: '监控设备',
-		component: jiankongshebei
-	}
-	,{
-		path: '/shebeixunjian',
-		name: '设备巡检',
-		component: shebeixunjian
-	}
-	,{
-		path: '/shebeixunjianstat',
-		name: '设备巡检统计',
-		component: shebeixunjian
-	}
-	,{
+	,	{
 		path: '/xuncharenwu',
 		name: '巡查任务',
 		component: xuncharenwu

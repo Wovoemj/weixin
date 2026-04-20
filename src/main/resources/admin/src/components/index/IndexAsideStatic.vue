@@ -271,37 +271,7 @@ export default {
 							}
 						}
 					})
-  					item.backMenu.forEach(item1=>{
-						if(item1.child&&item1.child.length>1 ) {
-							item1.child.forEach(item2=>{
-								if(item2.tableName=='shebeixunjian') {
-									if(
-										this.isAuth('shebeixunjian','设备故障率统计')
-									) {
-										item1.child.push({
-											allButtons: ['查看'],
-											buttons: ['查看'],
-											menu: '设备巡检统计',
-											tableName: 'shebeixunjianstat',
-										})
-									}
-								}
-							})
-						}else if(item1.child&&item1.child.length==1 ) {
-							if(item1.menu == '设备巡检管理') {
-								if(
-									this.isAuth('shebeixunjian','设备故障率统计')
-								) {
-									item1.child.push({
-										allButtons: ['查看'],
-										buttons: ['查看'],
-										menu: '设备巡检统计',
-										tableName: 'shebeixunjianstat',
-									})
-								}
-							}
-						}
-					})
+
 				}
 			})
 			
@@ -447,37 +417,6 @@ export default {
 												buttons: ['查看'],
 												menu: '事件记录统计',
 												tableName: 'shijianjilustat',
-											})
-										}
-									}
-								}
-							})
-  							item.backMenu.forEach(item1=>{
-								if(item1.child&&item1.child.length>1 ) {
-									item1.child.forEach(item2=>{
-										if(item2.tableName=='shebeixunjian') {
-											if(
-												this.isAuth('shebeixunjian','设备故障率统计')
-											) {
-												item1.child.push({
-													allButtons: ['查看'],
-													buttons: ['查看'],
-													menu: '设备巡检统计',
-													tableName: 'shebeixunjianstat',
-												})
-											}
-										}
-									})
-								}else if(item1.child&&(item1.child.length==1 )) {
-									if(item1.menu == '设备巡检管理') {
-										if(
-											this.isAuth('shebeixunjian','设备故障率统计')
-										) {
-											item1.child.push({
-												allButtons: ['查看'],
-												buttons: ['查看'],
-												menu: '设备巡检统计',
-												tableName: 'shebeixunjianstat',
 											})
 										}
 									}

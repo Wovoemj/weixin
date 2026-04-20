@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.RenwuwanchengDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.RenwuwanchengEntity" id="renwuwanchengMap">
+        <result property="renwubianhao" column="renwubianhao"/>
+        <result property="xunluoluxian" column="xunluoluxian"/>
+        <result property="renwufengmian" column="renwufengmian"/>
+        <result property="renwushijian" column="renwushijian"/>
+        <result property="wanchengshijian" column="wanchengshijian"/>
+        <result property="renwujieguo" column="renwujieguo"/>
+        <result property="beizhu" column="beizhu"/>
+        <result property="anbaozhanghao" column="anbaozhanghao"/>
+        <result property="anbaoxingming" column="anbaoxingming"/>
+        <result property="sfsh" column="sfsh"/>
+        <result property="shhf" column="shhf"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.RenwuwanchengVO" >
+		SELECT * FROM renwuwancheng  renwuwancheng         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.RenwuwanchengVO" >
+		SELECT  renwuwancheng.* FROM renwuwancheng  renwuwancheng 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.RenwuwanchengView" >
+
+		SELECT  renwuwancheng.* FROM renwuwancheng  renwuwancheng 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.RenwuwanchengView" >
+		SELECT * FROM renwuwancheng  renwuwancheng <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.JiankongshebeiDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.JiankongshebeiEntity" id="jiankongshebeiMap">
+        <result property="shebeibianhao" column="shebeibianhao"/>
+        <result property="shebeimingcheng" column="shebeimingcheng"/>
+        <result property="shebeileixing" column="shebeileixing"/>
+        <result property="shebeixiangqing" column="shebeixiangqing"/>
+        <result property="anzhuangweizhi" column="anzhuangweizhi"/>
+        <result property="jiankongtupian" column="jiankongtupian"/>
+        <result property="peizhishipin" column="peizhishipin"/>
+        <result property="shebeizhuangtai" column="shebeizhuangtai"/>
+        <result property="gengxinshijian" column="gengxinshijian"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.JiankongshebeiVO" >
+		SELECT * FROM jiankongshebei  jiankongshebei         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.JiankongshebeiVO" >
+		SELECT  jiankongshebei.* FROM jiankongshebei  jiankongshebei 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.JiankongshebeiView" >
+
+		SELECT  jiankongshebei.* FROM jiankongshebei  jiankongshebei 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.JiankongshebeiView" >
+		SELECT * FROM jiankongshebei  jiankongshebei <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

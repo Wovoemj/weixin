@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dao.XuncharenwuDao">
+
+	<!-- 可根据自己的需求，是否要使用 -->
+    <resultMap type="com.entity.XuncharenwuEntity" id="xuncharenwuMap">
+        <result property="renwumingcheng" column="renwumingcheng"/>
+        <result property="xunchaweizhi" column="xunchaweizhi"/>
+        <result property="xunchaneirong" column="xunchaneirong"/>
+        <result property="xunchashijian" column="xunchashijian"/>
+        <result property="renwufengmian" column="renwufengmian"/>
+        <result property="jifen" column="jifen"/>
+    </resultMap>
+
+	<select id="selectListVO"
+		resultType="com.entity.vo.XuncharenwuVO" >
+		SELECT * FROM xuncharenwu  xuncharenwu         
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectVO"
+		resultType="com.entity.vo.XuncharenwuVO" >
+		SELECT  xuncharenwu.* FROM xuncharenwu  xuncharenwu 	
+ 		<where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+
+    <select id="selectListView"
+		resultType="com.entity.view.XuncharenwuView" >
+
+		SELECT  xuncharenwu.* FROM xuncharenwu  xuncharenwu 	        
+        <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+	<select id="selectView"
+		resultType="com.entity.view.XuncharenwuView" >
+		SELECT * FROM xuncharenwu  xuncharenwu <where> 1=1 ${ew.sqlSegment}</where>
+	</select>
+	
+
+
+</mapper>

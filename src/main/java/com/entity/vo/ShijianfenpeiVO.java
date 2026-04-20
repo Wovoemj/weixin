@@ -1,0 +1,247 @@
+package com.entity.vo;
+
+import com.entity.ShijianfenpeiEntity;
+
+import com.baomidou.mybatisplus.annotations.TableName;
+import java.util.Date;
+import org.springframework.format.annotation.DateTimeFormat;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import java.io.Serializable;
+ 
+
+/**
+ * 事件分配
+ * @author 
+ * @email 
+ * @date 2026-03-03 19:36:48
+ */
+public class ShijianfenpeiVO  implements Serializable {
+	private static final long serialVersionUID = 1L;
+
+	 			
+	/**
+	 * 事件类型
+	 */
+	
+	private String shijianleixing;
+		
+	/**
+	 * 现场图片
+	 */
+	
+	private String xianchangtupian;
+		
+	/**
+	 * 事件描述
+	 */
+	
+	private String shijianmiaoshu;
+		
+	/**
+	 * 上报时间
+	 */
+		
+	@JsonFormat(locale="zh", timezone="GMT+8", pattern="yyyy-MM-dd HH:mm:ss")
+	@DateTimeFormat 
+	private Date shangbaoshijian;
+		
+	/**
+	 * 处理状态
+	 */
+	
+	private String chulizhuangtai;
+		
+	/**
+	 * 分配时间
+	 */
+		
+	@JsonFormat(locale="zh", timezone="GMT+8", pattern="yyyy-MM-dd HH:mm:ss")
+	@DateTimeFormat 
+	private Date fenpeishijian;
+		
+	/**
+	 * 学生学号
+	 */
+	
+	private String xueshengxuehao;
+		
+	/**
+	 * 学生姓名
+	 */
+	
+	private String xueshengxingming;
+		
+	/**
+	 * 安保账号
+	 */
+	
+	private String anbaozhanghao;
+		
+	/**
+	 * 安保姓名
+	 */
+	
+	private String anbaoxingming;
+				
+	
+	/**
+	 * 设置：事件类型
+	 */
+	 
+	public void setShijianleixing(String shijianleixing) {
+		this.shijianleixing = shijianleixing;
+	}
+	
+	/**
+	 * 获取：事件类型
+	 */
+	public String getShijianleixing() {
+		return shijianleixing;
+	}
+				
+	
+	/**
+	 * 设置：现场图片
+	 */
+	 
+	public void setXianchangtupian(String xianchangtupian) {
+		this.xianchangtupian = xianchangtupian;
+	}
+	
+	/**
+	 * 获取：现场图片
+	 */
+	public String getXianchangtupian() {
+		return xianchangtupian;
+	}
+				
+	
+	/**
+	 * 设置：事件描述
+	 */
+	 
+	public void setShijianmiaoshu(String shijianmiaoshu) {
+		this.shijianmiaoshu = shijianmiaoshu;
+	}
+	
+	/**
+	 * 获取：事件描述
+	 */
+	public String getShijianmiaoshu() {
+		return shijianmiaoshu;
+	}
+				
+	
+	/**
+	 * 设置：上报时间
+	 */
+	 
+	public void setShangbaoshijian(Date shangbaoshijian) {
+		this.shangbaoshijian = shangbaoshijian;
+	}
+	
+	/**
+	 * 获取：上报时间
+	 */
+	public Date getShangbaoshijian() {
+		return shangbaoshijian;
+	}
+				
+	
+	/**
+	 * 设置：处理状态
+	 */
+	 
+	public void setChulizhuangtai(String chulizhuangtai) {
+		this.chulizhuangtai = chulizhuangtai;
+	}
+	
+	/**
+	 * 获取：处理状态
+	 */
+	public String getChulizhuangtai() {
+		return chulizhuangtai;
+	}
+				
+	
+	/**
+	 * 设置：分配时间
+	 */
+	 
+	public void setFenpeishijian(Date fenpeishijian) {
+		this.fenpeishijian = fenpeishijian;
+	}
+	
+	/**
+	 * 获取：分配时间
+	 */
+	public Date getFenpeishijian() {
+		return fenpeishijian;
+	}
+				
+	
+	/**
+	 * 设置：学生学号
+	 */
+	 
+	public void setXueshengxuehao(String xueshengxuehao) {
+		this.xueshengxuehao = xueshengxuehao;
+	}
+	
+	/**
+	 * 获取：学生学号
+	 */
+	public String getXueshengxuehao() {
+		return xueshengxuehao;
+	}
+				
+	
+	/**
+	 * 设置：学生姓名
+	 */
+	 
+	public void setXueshengxingming(String xueshengxingming) {
+		this.xueshengxingming = xueshengxingming;
+	}
+	
+	/**
+	 * 获取：学生姓名
+	 */
+	public String getXueshengxingming() {
+		return xueshengxingming;
+	}
+				
+	
+	/**
+	 * 设置：安保账号
+	 */
+	 
+	public void setAnbaozhanghao(String anbaozhanghao) {
+		this.anbaozhanghao = anbaozhanghao;
+	}
+	
+	/**
+	 * 获取：安保账号
+	 */
+	public String getAnbaozhanghao() {
+		return anbaozhanghao;
+	}
+				
+	
+	/**
+	 * 设置：安保姓名
+	 */
+	 
+	public void setAnbaoxingming(String anbaoxingming) {
+		this.anbaoxingming = anbaoxingming;
+	}
+	
+	/**
+	 * 获取：安保姓名
+	 */
+	public String getAnbaoxingming() {
+		return anbaoxingming;
+	}
+			
+}

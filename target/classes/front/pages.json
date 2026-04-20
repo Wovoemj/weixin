@@ -1,0 +1,719 @@
+{
+	"pages": [ {
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "首页"
+		}
+	},{
+		"path": "pages/login/login",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "登录"
+		}
+	}, {
+		"path": "pages/register/register",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "注册"
+		}
+	}, {
+		"path": "pages/forget/forget",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "忘记密码"
+		}
+	}, {
+		"path": "pages/center/center",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的"
+		}
+	}, {
+		"path": "pages/user-info/user-info",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户信息"
+		}
+	}
+	, {
+		"path": "pages/news-detail/news-detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安全公告详情"
+		}
+	}
+	,{
+		"path": "pages/xuesheng/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "学生"
+		}
+	},{
+		"path": "pages/xuesheng/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "学生"
+		}
+	}
+	,{
+		"path": "pages/xuesheng/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "学生"
+		}
+	}
+	,{
+		"path": "pages/anbaorenyuan/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安保人员"
+		}
+	},{
+		"path": "pages/anbaorenyuan/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安保人员"
+		}
+	}
+	,{
+		"path": "pages/anbaorenyuan/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安保人员"
+		}
+	}
+	,{
+		"path": "pages/zhishileixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "知识类型"
+		}
+	},{
+		"path": "pages/zhishileixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "知识类型"
+		}
+	}
+	,{
+		"path": "pages/zhishileixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "知识类型"
+		}
+	}
+	,{
+		"path": "pages/anquanzhishi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安全知识"
+		}
+	},{
+		"path": "pages/anquanzhishi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安全知识"
+		}
+	}
+	,{
+		"path": "pages/anquanzhishi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安全知识"
+		}
+	}
+	,{
+		"path": "pages/zhishixuexi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "知识学习"
+		}
+	},{
+		"path": "pages/zhishixuexi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "知识学习"
+		}
+	}
+	,{
+		"path": "pages/zhishixuexi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "知识学习"
+		}
+	}
+	,{
+		"path": "pages/shijianleixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件类型"
+		}
+	},{
+		"path": "pages/shijianleixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件类型"
+		}
+	}
+	,{
+		"path": "pages/shijianleixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件类型"
+		}
+	}
+	,{
+		"path": "pages/urgenthelp/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "紧急救助"
+		}
+	},{
+		"path": "pages/urgenthelp/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "紧急救助"
+		}
+	}
+	,{
+		"path": "pages/urgenthelp/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "紧急救助"
+		}
+	}
+	,{
+		"path": "pages/shijianshangbao/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件上报"
+		}
+	},{
+		"path": "pages/shijianshangbao/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件上报"
+		}
+	}
+	,{
+		"path": "pages/shijianshangbao/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件上报"
+		}
+	}
+	,{
+		"path": "pages/shijianfenpei/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件分配"
+		}
+	},{
+		"path": "pages/shijianfenpei/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件分配"
+		}
+	}
+	,{
+		"path": "pages/shijianfenpei/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件分配"
+		}
+	}
+	,{
+		"path": "pages/shijianjilu/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件记录"
+		}
+	},{
+		"path": "pages/shijianjilu/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件记录"
+		}
+	}
+	,{
+		"path": "pages/shijianjilu/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "事件记录"
+		}
+	}
+	,{
+		"path": "pages/xunluorenwu/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡逻任务"
+		}
+	},{
+		"path": "pages/xunluorenwu/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡逻任务"
+		}
+	}
+	,{
+		"path": "pages/xunluorenwu/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡逻任务"
+		}
+	}
+	,{
+		"path": "pages/renwuwancheng/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "任务完成"
+		}
+	},{
+		"path": "pages/renwuwancheng/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "任务完成"
+		}
+	}
+	,{
+		"path": "pages/renwuwancheng/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "任务完成"
+		}
+	}
+	,{
+		"path": "pages/shebeileixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "设备类型"
+		}
+	},{
+		"path": "pages/shebeileixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "设备类型"
+		}
+	}
+	,{
+		"path": "pages/shebeileixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "设备类型"
+		}
+	}
+	,{
+		"path": "pages/jiankongshebei/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "监控设备"
+		}
+	},{
+		"path": "pages/jiankongshebei/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "监控设备"
+		}
+	}
+	,{
+		"path": "pages/jiankongshebei/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "监控设备"
+		}
+	}
+	,{
+		"path": "pages/shebeixunjian/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "设备巡检"
+		}
+	},{
+		"path": "pages/shebeixunjian/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "设备巡检"
+		}
+	}
+	,{
+		"path": "pages/shebeixunjian/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "设备巡检"
+		}
+	}
+	,{
+		"path": "pages/xuncharenwu/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡查任务"
+		}
+	},{
+		"path": "pages/xuncharenwu/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡查任务"
+		}
+	}
+	,{
+		"path": "pages/xuncharenwu/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡查任务"
+		}
+	}
+	,{
+		"path": "pages/xunchadaka/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡查打卡"
+		}
+	},{
+		"path": "pages/xunchadaka/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡查打卡"
+		}
+	}
+	,{
+		"path": "pages/xunchadaka/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "巡查打卡"
+		}
+	}
+	,{
+		"path": "pages/tousuyujianyi/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "投诉与建议"
+		}
+	},{
+		"path": "pages/tousuyujianyi/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "投诉与建议"
+		}
+	}
+	,{
+		"path": "pages/tousuyujianyi/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "投诉与建议"
+		}
+	}
+	,{
+		"path": "pages/news/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安全公告"
+		}
+	},{
+		"path": "pages/news/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "安全公告"
+		}
+	}
+	,{
+		"path": "pages/chatmessage/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "消息表"
+		}
+	},{
+		"path": "pages/chatmessage/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "消息表"
+		}
+	}
+	,{
+		"path": "pages/chatmessage/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "消息表"
+		}
+	}
+	,{
+		"path": "pages/friend/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "好友表"
+		}
+	},{
+		"path": "pages/friend/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "好友表"
+		}
+	}
+	,{
+		"path": "pages/friend/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "好友表"
+		}
+	}
+	,{
+		"path": "pages/syslog/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统日志"
+		}
+	},{
+		"path": "pages/syslog/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统日志"
+		}
+	}
+	,{
+		"path": "pages/syslog/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统日志"
+		}
+	}
+	,{
+		"path": "pages/popupremind/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "弹窗提醒"
+		}
+	},{
+		"path": "pages/popupremind/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "弹窗提醒"
+		}
+	}
+	,{
+		"path": "pages/popupremind/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "弹窗提醒"
+		}
+	}
+	,{
+		"path": "pages/storeup/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	},{
+		"path": "pages/storeup/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/storeup/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/systemintro/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统简介"
+		}
+	},{
+		"path": "pages/systemintro/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统简介"
+		}
+	}
+	,{
+		"path": "pages/systemintro/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "系统简介"
+		}
+	}
+	,{
+		"path": "pages/smsregistercode/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "短信验证码"
+		}
+	},{
+		"path": "pages/smsregistercode/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "短信验证码"
+		}
+	}
+	,{
+		"path": "pages/smsregistercode/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "短信验证码"
+		}
+	}
+	,{
+		"path": "pages/users/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	},{
+		"path": "pages/users/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "pages/users/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "common/linkOthers/linkOthers",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "基于微信小程序的校园安全监控系统设计与实现",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#323232",
+		"selectedColor": "#174ADD",
+		"borderStyle": "white",
+		"backgroundColor": "#F6F8FE",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabs/index.png",
+				"selectedIconPath": "static/tabs/index1.png",
+				"text": "首页"
+			}
+			
+
+			,{
+				"pagePath": "pages/anquanzhishi/list",
+				"iconPath": "/static/tabs/icon1.png",
+				"selectedIconPath": "/static/tabs/icon1_act.png",
+				"text": "安全知识"
+			}
+			,{
+				"pagePath": "pages/xuncharenwu/list",
+				"iconPath": "/static/tabs/icon2.png",
+				"selectedIconPath": "/static/tabs/icon2_act.png",
+				"text": "巡查任务"
+			}
+
+
+
+
+
+			,{
+				"pagePath": "pages/center/center",
+				"iconPath": "static/tabs/mine.png",
+				"selectedIconPath": "static/tabs/mine1.png",
+				"text": "我的"
+			}
+		]
+	}
+}
